@@ -1,0 +1,14 @@
+{
+  "ADAPTATION_POWER.title": "Adaptation",
+  "ADAPTATION_POWER.description": "At the start of your turn, gain 1 Strength until you have Strength.",
+  "ADAPTATION_POWER.smartDescription": "At the start of your turn, gain 1 [gold]Strength[/gold] until you have [blue]{Amount}[/blue] [gold]Strength[/gold].",
+  "HIVE_GROWTH_POWER.title": "Hive Growth",
+  "HIVE_GROWTH_POWER.description": "At the start of your turn, gain Block.\nLasts for turns.",
+  "HIVE_GROWTH_POWER.smartDescription": "At the start of your turn, gain [blue]{Block}[/blue] [gold]Block[/gold].\nLasts for [blue]{Amount}[/blue] {Amount:plural:turn|turns}.",
+  "HUMAN_BEEHIVE_POWER.title": "Human Beehive",
+  "HUMAN_BEEHIVE_POWER.description": "After taking unblocked damage times, take an extra turn once.",
+  "HUMAN_BEEHIVE_POWER.smartDescription": "After taking unblocked damage [blue]{Amount}[/blue] {Amount:plural:time|times}, take an extra turn once.",
+  "SWARM_FOCUS_POWER.title": "Swarm Focus",
+  "SWARM_FOCUS_POWER.description": "Whenever an enemy loses HP, it loses more HP.",
+  "SWARM_FOCUS_POWER.smartDescription": "Whenever an enemy loses HP, it loses [blue]{Amount}[/blue] more HP."
+}

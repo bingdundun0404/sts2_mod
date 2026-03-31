@@ -1,0 +1,62 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="Ashen Hermit Mod"
+run/main_scene="res://ashen_hermit_mod/scenes/dev_stub.tscn"
+config/features=PackedStringArray("4.5", "C#")
+run/flush_stdout_on_print=true
+
+[debug]
+
+settings/gdscript/always_track_call_stacks=true
+file_logging/max_file_size_mb=64
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[dotnet]
+
+project/assembly_name="ashen_hermit_mod"
+project/solution_directory="./"
+
+[editor]
+
+export/convert_text_resources_to_binary=false
+
+[filesystem]
+
+import/blender/enabled=false
+
+[gui]
+
+common/snap_controls_to_pixels=false
+fonts/dynamic_fonts/use_oversampling=false
+
+[physics]
+
+2d/physics_engine="Dummy"
+3d/physics_engine="Dummy"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/screen_space_roughness_limiter/enabled=false
+environment/defaults/default_clear_color=Color(0.0923724, 0.122398, 0.116929, 1)

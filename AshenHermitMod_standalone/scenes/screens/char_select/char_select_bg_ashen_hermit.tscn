@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://d4k2ig4l2q5cw"]
+
+[ext_resource type="Texture2D" uid="uid://va6m83c6kml3" path="res://images/packed/character_select/Entomancer_select.png" id="1_2vt6c"]
+
+[node name="TextureRect" type="TextureRect"]
+offset_top = -2.0
+offset_right = 2332.0
+offset_bottom = 1408.0
+texture = ExtResource("1_2vt6c")

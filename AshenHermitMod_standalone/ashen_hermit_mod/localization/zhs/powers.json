@@ -1,0 +1,14 @@
+{
+  "ADAPTATION_POWER.title": "适应",
+  "ADAPTATION_POWER.description": "在你的回合开始时，获得1点力量，直到你拥有点力量为止。",
+  "ADAPTATION_POWER.smartDescription": "在你的回合开始时，获得1点[gold]力量[/gold]，直到你拥有[blue]{Amount}[/blue]点[gold]力量[/gold]为止。",
+  "HIVE_GROWTH_POWER.title": "蜂巢生长",
+  "HIVE_GROWTH_POWER.description": "在你的回合开始时，获得格挡。\n持续回合。",
+  "HIVE_GROWTH_POWER.smartDescription": "在你的回合开始时，获得[blue]{Block}[/blue]点[gold]格挡[/gold]。\n持续[blue]{Amount}[/blue]个回合。",
+  "HUMAN_BEEHIVE_POWER.title": "人体蜂房",
+  "HUMAN_BEEHIVE_POWER.description": "受到次未被格挡的伤害后，额外进行一个回合，仅触发一次。",
+  "HUMAN_BEEHIVE_POWER.smartDescription": "受到[blue]{Amount}[/blue]次未被格挡的伤害后，额外进行一个回合，仅触发一次。",
+  "SWARM_FOCUS_POWER.title": "蜂群集中",
+  "SWARM_FOCUS_POWER.description": "每当敌人失去生命时，额外失去点生命。",
+  "SWARM_FOCUS_POWER.smartDescription": "每当敌人失去生命时，额外失去[blue]{Amount}[/blue]点生命。"
+}

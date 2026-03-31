@@ -1,0 +1,15 @@
+{
+  "ASHEN_HERMIT.title": "Entomancer",
+  "ASHEN_HERMIT.titleObject": "Entomancer",
+  "ASHEN_HERMIT.description": "A hivebound spellcaster who commands venom, brood, and living swarms.\nOverwhelms foes through relentless pressure and insectile sorcery.",
+  "ASHEN_HERMIT.pronounObject": "him",
+  "ASHEN_HERMIT.pronounPossessive": "his",
+  "ASHEN_HERMIT.pronounSubject": "he",
+  "ASHEN_HERMIT.possessiveAdjective": "his",
+  "ASHEN_HERMIT.cardsModifierTitle": "Entomancer Cards",
+  "ASHEN_HERMIT.cardsModifierDescription": "Entomancer cards now appear in rewards and shops.",
+  "ASHEN_HERMIT.eventDeathPrevention": "The swarm has not finished feeding.",
+  "ASHEN_HERMIT.unlockText": "This starter mod character is available immediately.",
+  "ASHEN_HERMIT.goldMonologue": "[sine]Amber, resin, venom, tribute... every cache feeds the hive.[/sine]",
+  "ASHEN_HERMIT.aromaPrinciple": "[sine][red]Listen closely. The swarm always finds a way in.[/red][/sine]"
+}

@@ -1,0 +1,20 @@
+# Godot and .NET generated state
+**/.godot/
+**/.dotnet/
+**/.dotnet_cli/
+**/bin/
+**/obj/
+**/.vs/
+
+# Build and export outputs
+**/*.dll
+**/*.pdb
+**/*.pck
+!Ashen Hermit/ashen_hermit_mod.dll
+!Ashen Hermit/ashen_hermit_mod.pck
+!Ashen Hermit/mod_manifest.json
+
+# OS/editor noise
+Thumbs.db
+desktop.ini
+.DS_Store

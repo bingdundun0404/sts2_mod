@@ -1,0 +1,11 @@
+{
+  "id": "ashen_hermit_mod",
+  "pck_name": "ashen_hermit_mod",
+  "name": "Ashen Hermit",
+  "author": "YourName",
+  "description": "Starter character mod scaffold for Slay the Spire 2.",
+  "version": "0.1.0",
+  "has_pck": true,
+  "has_dll": true,
+  "affects_gameplay": true
+}

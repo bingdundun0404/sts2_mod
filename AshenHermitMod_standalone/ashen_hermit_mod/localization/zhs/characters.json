@@ -1,0 +1,15 @@
+{
+  "ASHEN_HERMIT.title": "蜂群术士",
+  "ASHEN_HERMIT.titleObject": "蜂群术士",
+  "ASHEN_HERMIT.description": "一名与蜂巢共生的施术者，驱使毒液、幼群与活体虫潮作战。\n以持续侵蚀与群体压制慢慢吞没敌人。",
+  "ASHEN_HERMIT.pronounObject": "他",
+  "ASHEN_HERMIT.pronounPossessive": "他的",
+  "ASHEN_HERMIT.pronounSubject": "他",
+  "ASHEN_HERMIT.possessiveAdjective": "他的",
+  "ASHEN_HERMIT.cardsModifierTitle": "蜂群术士卡牌",
+  "ASHEN_HERMIT.cardsModifierDescription": "蜂群术士的卡牌现在会出现在奖励和商店中。",
+  "ASHEN_HERMIT.eventDeathPrevention": "虫群还没享用完这场盛宴。",
+  "ASHEN_HERMIT.unlockText": "这个起步模组角色默认可直接使用。",
+  "ASHEN_HERMIT.goldMonologue": "[sine]琥珀、树脂、毒液、贡品……都将回流蜂巢。[/sine]",
+  "ASHEN_HERMIT.aromaPrinciple": "[sine][red]仔细听。虫群总能找到缝隙钻进去。[/red][/sine]"
+}
